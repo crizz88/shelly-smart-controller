@@ -1,3 +1,8 @@
+/*
+ * Copyright (c) 2026 cR!zZ
+ * Licensed under the MIT License. See LICENSE file in the project root for full license information.
+ */
+
 /*************************************************************************************************************************
  * Smart pump control for hybrid central heating. 
  * @author: cR!zZ
